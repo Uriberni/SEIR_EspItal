@@ -1,0 +1,10 @@
+# MATLAB autosaves and local settings
+*.asv
+*.m~
+*.mlx~
+matlab.mat
+
+# Excel lock files and OS metadata
+~$*
+.DS_Store
+Thumbs.db
